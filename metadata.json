@@ -1,0 +1,6 @@
+{
+  "name": "ScholarDesk",
+  "description": "Smart student assistant agent that helps manage assignments, exams, study schedules, Google Calendar, Google Drive, and deadlines with persistent memory and human approval gates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
